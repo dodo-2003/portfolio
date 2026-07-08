@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tajammul Iqbal — AI Automation Engineer, Full-Stack Developer, IoT Hardware Designer</title>
 <meta name="description" content="Portfolio of Tajammul Iqbal — AI voice agents, trading systems, full-stack dashboards, and fab-ready circuit boards. 20+ documented projects across the US, Australia, the Gulf, and Pakistan.">
+<meta name="theme-color" content="#0f0f0d">
 <meta property="og:title" content="Tajammul Iqbal — Portfolio">
 <meta property="og:description" content="AI agents, dashboards & circuit boards. An indexed archive of 20+ real projects with real numbers.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,18 +13,19 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,300;1,9..144,400&family=JetBrains+Mono:wght@400;500;600&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #faf7f2;
-    --bg-alt: #f3ede3;
-    --ink: #1a1a1a;
-    --ink-soft: #4a4a4a;
-    --ink-mute: #8a8580;
-    --line: #2a2624;
-    --line-soft: #d8d2c5;
-    --accent: #d24317;
-    --accent-soft: #f4d4c5;
-    --gold: #b88a3a;
-    --green: #4a6b3a;
-    --paper: #ffffff;
+    --bg: #0f0f0d;
+    --bg-alt: #151512;
+    --ink: #f2efe8;
+    --ink-soft: #c6c0b4;
+    --ink-mute: #837e72;
+    --line: #4a463e;
+    --line-soft: #2a2823;
+    --accent: #f05423;
+    --accent-soft: rgba(240, 84, 35, 0.35);
+    --gold: #e0a44c;
+    --green: #6fa08b;
+    --teal: #3f6f6a;
+    --paper: #191916;
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -38,8 +40,20 @@
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
     background-image:
-      radial-gradient(ellipse 800px 400px at 80% 0%, rgba(210, 67, 23, 0.04), transparent),
-      radial-gradient(ellipse 600px 300px at 0% 60%, rgba(184, 138, 58, 0.04), transparent);
+      radial-gradient(ellipse 900px 500px at 85% -5%, rgba(240, 84, 35, 0.14), transparent 60%),
+      radial-gradient(ellipse 700px 450px at -5% 30%, rgba(63, 111, 106, 0.16), transparent 60%),
+      radial-gradient(ellipse 900px 500px at 55% 105%, rgba(42, 77, 69, 0.20), transparent 65%);
+    background-attachment: fixed;
+  }
+  /* film grain over everything, like the reference */
+  body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
+    opacity: 0.05;
+    pointer-events: none;
+    z-index: 9999;
   }
 
   .container { max-width: 1180px; margin: 0 auto; padding: 0 32px; }
@@ -54,7 +68,7 @@
     top: 0;
     z-index: 100;
     backdrop-filter: blur(8px);
-    background: rgba(250, 247, 242, 0.92);
+    background: rgba(15, 15, 13, 0.85);
   }
   .header-inner {
     display: flex;
@@ -90,7 +104,22 @@
   .hero {
     padding: 110px 0 72px;
     border-bottom: 1px solid var(--line);
+    position: relative;
+    overflow: hidden;
   }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: -15%;
+    background:
+      radial-gradient(ellipse 55% 45% at 78% 18%, rgba(240, 84, 35, 0.30), transparent 65%),
+      radial-gradient(ellipse 45% 40% at 58% 42%, rgba(224, 164, 76, 0.14), transparent 60%),
+      radial-gradient(ellipse 65% 55% at 12% 85%, rgba(63, 111, 106, 0.32), transparent 65%),
+      radial-gradient(ellipse 50% 45% at 40% 110%, rgba(42, 77, 69, 0.30), transparent 60%);
+    filter: blur(48px);
+    pointer-events: none;
+  }
+  .hero .container { position: relative; z-index: 1; }
   .eyebrow {
     font-family: 'JetBrains Mono', monospace;
     font-size: 11px;
@@ -128,6 +157,49 @@
     color: var(--ink-soft);
     max-width: 740px;
   }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.7fr 0.9fr;
+    gap: 64px;
+    align-items: center;
+  }
+  .hero-figure { margin: 0; position: relative; max-width: 340px; justify-self: end; }
+  .hero-figure::before {
+    content: '';
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    width: 100%;
+    height: 100%;
+    border: 1px solid var(--line-soft);
+    border-radius: 4px;
+    z-index: 0;
+  }
+  .hero-figure img {
+    position: relative;
+    width: 100%;
+    height: auto;
+    display: block;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: 30% 68%;
+    border-radius: 4px;
+    border: 1px solid var(--line);
+    filter: saturate(0.82) contrast(1.05) brightness(0.88);
+    z-index: 1;
+  }
+  .hero-figure figcaption {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--ink-mute);
+  }
+  .hero-figure figcaption b { color: var(--accent); font-weight: 500; }
   .hero-roles {
     margin-top: 28px;
     display: flex;
@@ -378,9 +450,147 @@
     margin-left: 10px;
     vertical-align: middle;
   }
-  .badge.shipped { background: rgba(74,107,58,0.1); color: var(--green); border: 1px solid rgba(74,107,58,0.3); }
-  .badge.scoped { background: rgba(184,138,58,0.1); color: var(--gold); border: 1px solid rgba(184,138,58,0.35); }
-  .badge.venture { background: rgba(210,67,23,0.07); color: var(--accent); border: 1px solid rgba(210,67,23,0.3); }
+  .badge.shipped { background: rgba(111,160,139,0.12); color: var(--green); border: 1px solid rgba(111,160,139,0.35); }
+  .badge.scoped { background: rgba(224,164,76,0.12); color: var(--gold); border: 1px solid rgba(224,164,76,0.35); }
+  .badge.venture { background: rgba(240,84,35,0.1); color: var(--accent); border: 1px solid rgba(240,84,35,0.35); }
+
+  /* ─── ANIMATIONS ─── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: none; }
+  }
+  .hero .eyebrow { animation: fadeUp 0.7s 0.05s both; }
+  .hero h1 { animation: fadeUp 0.8s 0.15s both; }
+  .hero-deck { animation: fadeUp 0.8s 0.3s both; }
+  .hero-roles { animation: fadeUp 0.8s 0.45s both; }
+  .hero-figure { animation: fadeUp 0.9s 0.35s both; }
+  .hero-meta { animation: fadeUp 0.9s 0.6s both; }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible { opacity: 1; transform: none; }
+
+  /* ─── POSITIONING MAP (Chapter 00) ─── */
+  .quad-wrap {
+    margin: 48px 0 0;
+    padding: 40px;
+    background: var(--paper);
+    border: 1px solid var(--line-soft);
+    border-radius: 4px;
+  }
+  .quad-svg { width: 100%; height: auto; display: block; }
+  .quad-svg .axis { stroke: var(--line); stroke-width: 1.2; }
+  .quad-svg .gridline { stroke: #26241f; stroke-width: 1; }
+  .quad-svg .axis-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    fill: var(--ink-soft);
+  }
+  .quad-svg .quad-hint {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 13px;
+    fill: var(--ink-mute);
+  }
+  .quad-svg .dot-title {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    font-size: 18px;
+    fill: var(--ink);
+  }
+  .quad-svg .dot-title.hot { fill: var(--accent); letter-spacing: 0.04em; }
+  .quad-svg .dot-caption {
+    font-family: 'Inter Tight', sans-serif;
+    font-size: 11.5px;
+    fill: var(--ink-soft);
+  }
+  .quad-dot {
+    opacity: 0;
+    transform: scale(0.5);
+    transform-origin: center;
+    transform-box: fill-box;
+    transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.7, 0.3, 1.25);
+    cursor: pointer;
+  }
+  .quad-dot.visible { opacity: 1; transform: scale(1); }
+  .quad-svg a:nth-of-type(1) .quad-dot { transition-delay: 0.05s; }
+  .quad-svg a:nth-of-type(2) .quad-dot { transition-delay: 0.18s; }
+  .quad-svg a:nth-of-type(3) .quad-dot { transition-delay: 0.31s; }
+  .quad-svg a:nth-of-type(4) .quad-dot { transition-delay: 0.44s; }
+  .quad-svg a:nth-of-type(5) .quad-dot { transition-delay: 0.57s; }
+  @keyframes haloPulse {
+    0%, 100% { transform: scale(1); opacity: 0.55; }
+    50% { transform: scale(1.14); opacity: 0.3; }
+  }
+  .quad-dot .halo {
+    transform-origin: center;
+    transform-box: fill-box;
+    animation: haloPulse 3.4s ease-in-out infinite;
+  }
+  .quad-dot .core { transform-origin: center; transform-box: fill-box; transition: transform 0.25s; }
+  .quad-dot:hover .core { transform: scale(1.25); }
+  .quad-legend {
+    margin-top: 28px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 14px 24px;
+    font-size: 13px;
+    color: var(--ink-soft);
+  }
+  .quad-legend a {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    color: var(--ink-soft);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .quad-legend a:hover { color: var(--accent); }
+  .legend-dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
+
+  /* ─── BIG NUMBERS BAND ─── */
+  .bignum-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 32px 40px;
+    margin-top: 64px;
+  }
+  .bignum { border-top: 1px solid var(--line); padding-top: 20px; }
+  .bignum .n {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: clamp(44px, 5vw, 64px);
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .bignum .n em { font-style: normal; color: var(--accent); }
+  .bignum .l {
+    margin-top: 10px;
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    line-height: 1.5;
+    max-width: 260px;
+  }
+  .bignum .src {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--ink-mute);
+    margin-top: 8px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero .eyebrow, .hero h1, .hero-deck, .hero-roles, .hero-figure, .hero-meta { animation: none; }
+    .reveal, .project { opacity: 1; transform: none; transition: none; }
+    .quad-dot { opacity: 1; transform: none; transition: none; }
+    .quad-dot .halo { animation: none; }
+  }
 
   /* ─── ABOUT / CONTACT ─── */
   .about-grid {
@@ -439,6 +649,11 @@
   }
   .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
 
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 48px; }
+    .hero-figure { max-width: 400px; }
+  }
+
   @media (max-width: 640px) {
     .project { padding: 26px 20px; }
     .proj-num { min-width: auto; }
@@ -470,17 +685,25 @@
 <section class="hero" id="top">
   <div class="container">
     <div class="eyebrow">Portfolio — Tajammul Iqbal — Lahore, PK</div>
-    <h1>AI agents, dashboards &amp; <em>circuit boards.</em></h1>
-    <p class="hero-deck">I design and ship complete systems — voice AI that makes 8,000 calls a day, trading pipelines that read the news in real time, dashboards that replace whole workflows, and wearable hardware taken from schematic to fab-ready Gerbers. This page is the full index of that work, with the real numbers.</p>
-    <div class="hero-roles">
-      <span class="role-chip">AI Automation Engineer</span>
-      <span class="role-chip">Full-Stack Developer</span>
-      <span class="role-chip">IoT Hardware Designer</span>
-      <span class="role-chip">Solutions Architect</span>
-      <span class="role-chip">Co-Founder — Minibox Digital</span>
+    <div class="hero-grid">
+      <div class="hero-text">
+        <h1>AI agents, dashboards &amp; <em>circuit boards.</em></h1>
+        <p class="hero-deck">I design and ship complete systems — voice AI that makes 8,000 calls a day, trading pipelines that read the news in real time, dashboards that replace whole workflows, and wearable hardware taken from schematic to fab-ready Gerbers. This page is the full index of that work, with the real numbers.</p>
+        <div class="hero-roles">
+          <span class="role-chip">AI Automation Engineer</span>
+          <span class="role-chip">Full-Stack Developer</span>
+          <span class="role-chip">IoT Hardware Designer</span>
+          <span class="role-chip">Solutions Architect</span>
+          <span class="role-chip">Co-Founder — Minibox Digital</span>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="tajammul.jpg" alt="Tajammul Iqbal" width="825" height="1100">
+        <figcaption><span><b>fig. 01</b> — the author</span><span>Lahore, PK</span></figcaption>
+      </figure>
     </div>
     <div class="hero-meta">
-      <div class="meta-item"><div class="label">Projects indexed</div><div class="value">23</div></div>
+      <div class="meta-item"><div class="label">Projects indexed</div><div class="value">21</div></div>
       <div class="meta-item"><div class="label">Production n8n workflows</div><div class="value">60+</div></div>
       <div class="meta-item"><div class="label">PCB revisions to fab</div><div class="value">3</div></div>
       <div class="meta-item"><div class="label">Markets served</div><div class="value">US · AU · UAE · PK</div></div>
@@ -493,18 +716,111 @@
   <div class="container">
     <div class="toc-title">Index of Work</div>
     <div class="toc-grid">
+      <a class="toc-item" href="#map"><span class="toc-num">00</span><span class="toc-text">The Map &amp; The Numbers<small>Where the work sits, and what it measured</small></span></a>
       <a class="toc-item" href="#ai"><span class="toc-num">01</span><span class="toc-text">AI &amp; Automation Systems<small>Voice agents, trading pipelines, multi-agent orchestration — 6 projects</small></span></a>
       <a class="toc-item" href="#fullstack"><span class="toc-num">02</span><span class="toc-text">Full-Stack Products<small>Dashboards, platforms, mobile apps — 6 projects</small></span></a>
       <a class="toc-item" href="#hardware"><span class="toc-num">03</span><span class="toc-text">IoT &amp; Hardware<small>Wearables, industrial sensors, product design — 4 projects</small></span></a>
-      <a class="toc-item" href="#ventures"><span class="toc-num">04</span><span class="toc-text">Ventures &amp; Consulting<small>Agency, research, market entry, operations — 5 projects</small></span></a>
+      <a class="toc-item" href="#ventures"><span class="toc-num">04</span><span class="toc-text">Ventures &amp; Consulting<small>Agency, research, commerce operations — 3 projects</small></span></a>
       <a class="toc-item" href="#research"><span class="toc-num">05</span><span class="toc-text">Research &amp; Education<small>ML coursework, capstone, product discovery — 2 entries</small></span></a>
       <a class="toc-item" href="#contact"><span class="toc-num">06</span><span class="toc-text">Work With Me<small>Contact, availability, links</small></span></a>
     </div>
   </div>
 </section>
 
+<!-- ═══ 00 MAP & NUMBERS ═══ -->
+<section class="chapter" id="map">
+  <div class="container">
+    <div class="chapter-num">Chapter 00 — Orientation</div>
+    <h2 class="chapter-title">The map &amp; <em>the numbers.</em></h2>
+    <p class="chapter-deck">Five bodies of work, plotted by what they're made of and how far they went. Every dot is clickable — and every number below came from a real project file, not a landing page.</p>
+
+    <div class="quad-wrap reveal">
+      <svg class="quad-svg" viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Positioning map of five work areas">
+        <!-- grid -->
+        <g>
+          <line class="gridline" x1="150" y1="120" x2="150" y2="500"/>
+          <line class="gridline" x1="250" y1="120" x2="250" y2="500"/>
+          <line class="gridline" x1="350" y1="120" x2="350" y2="500"/>
+          <line class="gridline" x1="550" y1="120" x2="550" y2="500"/>
+          <line class="gridline" x1="650" y1="120" x2="650" y2="500"/>
+          <line class="gridline" x1="750" y1="120" x2="750" y2="500"/>
+          <line class="gridline" x1="80" y1="185" x2="820" y2="185"/>
+          <line class="gridline" x1="80" y1="245" x2="820" y2="245"/>
+          <line class="gridline" x1="80" y1="375" x2="820" y2="375"/>
+          <line class="gridline" x1="80" y1="435" x2="820" y2="435"/>
+        </g>
+        <!-- axes -->
+        <line class="axis" x1="80" y1="310" x2="820" y2="310"/>
+        <line class="axis" x1="450" y1="100" x2="450" y2="520"/>
+        <!-- axis labels -->
+        <text class="axis-label" x="450" y="72" text-anchor="middle">↑ SHIPPED &amp; RUNNING</text>
+        <text class="axis-label" x="450" y="558" text-anchor="middle">STRATEGY &amp; RESEARCH ↓</text>
+        <text class="axis-label" x="80" y="296" text-anchor="start">← SOFTWARE</text>
+        <text class="axis-label" x="820" y="296" text-anchor="end">HARDWARE →</text>
+
+        <!-- AI & Automation — flagship -->
+        <a href="#ai"><g class="quad-dot">
+          <circle class="halo" cx="235" cy="185" r="62" fill="#f05423" opacity="0.16"/>
+          <circle cx="235" cy="185" r="38" fill="#f05423" opacity="0.25"/>
+          <circle class="core" cx="235" cy="185" r="15" fill="#f05423"/>
+          <text class="dot-title hot" x="235" y="102" text-anchor="middle">AI &amp; AUTOMATION</text>
+          <text class="dot-caption" x="235" y="270" text-anchor="middle">6 systems · voice, trading, agents</text>
+        </g></a>
+
+        <!-- Full-Stack Products -->
+        <a href="#fullstack"><g class="quad-dot">
+          <circle class="halo" cx="370" cy="285" r="42" fill="#f2efe8" opacity="0.1"/>
+          <circle class="core" cx="370" cy="285" r="12" fill="#f2efe8"/>
+          <text class="dot-title" x="370" y="218" text-anchor="middle">Full-Stack Products</text>
+          <text class="dot-caption" x="370" y="236" text-anchor="middle">6 builds · dashboards, platforms, apps</text>
+        </g></a>
+
+        <!-- IoT & Hardware -->
+        <a href="#hardware"><g class="quad-dot">
+          <circle class="halo" cx="660" cy="200" r="48" fill="#6fa08b" opacity="0.14"/>
+          <circle class="core" cx="660" cy="200" r="13" fill="#6fa08b"/>
+          <text class="dot-title" x="660" y="130" text-anchor="middle">IoT &amp; Hardware</text>
+          <text class="dot-caption" x="660" y="272" text-anchor="middle">4 products · PCBs, sensors, wearables</text>
+        </g></a>
+
+        <!-- Ventures & Consulting -->
+        <a href="#ventures"><g class="quad-dot">
+          <circle class="halo" cx="560" cy="420" r="46" fill="#e0a44c" opacity="0.15"/>
+          <circle class="core" cx="560" cy="420" r="13" fill="#e0a44c"/>
+          <text class="dot-title" x="560" y="352" text-anchor="middle">Ventures &amp; Consulting</text>
+          <text class="dot-caption" x="560" y="492" text-anchor="middle">3 engagements · agency, research, commerce</text>
+        </g></a>
+
+        <!-- Research & Education -->
+        <a href="#research"><g class="quad-dot">
+          <circle class="halo" cx="235" cy="430" r="34" fill="#8a8580" opacity="0.14"/>
+          <circle class="core" cx="235" cy="430" r="10" fill="#8a8580"/>
+          <text class="dot-title" x="235" y="384" text-anchor="middle">Research &amp; Education</text>
+          <text class="dot-caption" x="235" y="482" text-anchor="middle">ML coursework · product discovery</text>
+        </g></a>
+      </svg>
+      <div class="quad-legend">
+        <a href="#ai"><span class="legend-dot" style="background:#f05423"></span>AI &amp; Automation — where most work lives</a>
+        <a href="#fullstack"><span class="legend-dot" style="background:#f2efe8"></span>Full-Stack — software, end to end</a>
+        <a href="#hardware"><span class="legend-dot" style="background:#6fa08b"></span>IoT — atoms, fab-ready</a>
+        <a href="#ventures"><span class="legend-dot" style="background:#e0a44c"></span>Ventures — business built around it</a>
+        <a href="#research"><span class="legend-dot" style="background:#8a8580"></span>Research — the foundations</a>
+      </div>
+    </div>
+
+    <div class="bignum-grid">
+      <div class="bignum reveal"><div class="n count">43,220</div><div class="l">outbound calls analyzed to design the AI dialer's economics</div><div class="src">MaxoBiz / SysMD</div></div>
+      <div class="bignum reveal"><div class="n count">12.5<em>×</em></div><div class="l">projected call volume vs the 5-person human team it augments</div><div class="src">MaxoBiz / SysMD</div></div>
+      <div class="bignum reveal"><div class="n count">1,500</div><div class="l">parcels verified per day through one dashboard instead of four tools</div><div class="src">Fast Track</div></div>
+      <div class="bignum reveal"><div class="n count">79</div><div class="l">API fields mapped while reverse-engineering a private carrier API</div><div class="src">Fast Track</div></div>
+      <div class="bignum reveal"><div class="n count">102</div><div class="l">industrial sensors engineered across 17 plant warehouses</div><div class="src">Nestlé Pakistan</div></div>
+      <div class="bignum reveal"><div class="n count">60<em>+</em></div><div class="l">production n8n workflows built, deployed, and documented</div><div class="src">Across all projects</div></div>
+    </div>
+  </div>
+</section>
+
 <!-- ═══ 01 AI & AUTOMATION ═══ -->
-<section class="chapter" id="ai">
+<section class="chapter alt" id="ai">
   <div class="container">
     <div class="chapter-num">Chapter 01 — Six Projects</div>
     <h2 class="chapter-title">AI &amp; Automation <em>Systems</em></h2>
@@ -539,7 +855,7 @@
       <div class="proj-head">
         <span class="proj-num">1.2</span>
         <div class="proj-title-wrap">
-          <h3 class="proj-title">BLOBBLER — Biotech Catalyst Trading System <span class="badge shipped">v2.0 Delivered</span></h3>
+          <h3 class="proj-title">StockBot — Biotech Catalyst Trading System <span class="badge shipped">v2.0 Delivered</span></h3>
           <div class="proj-meta">T-Zone (Esports-Tzone) — Dubai · <b>2025–2026</b></div>
         </div>
         <div class="proj-roles"><span>System Architect</span><span>Automation Engineer</span><span>Technical Writer</span></div>
@@ -653,7 +969,7 @@
 </section>
 
 <!-- ═══ 02 FULL-STACK ═══ -->
-<section class="chapter alt" id="fullstack">
+<section class="chapter" id="fullstack">
   <div class="container">
     <div class="chapter-num">Chapter 02 — Six Projects</div>
     <h2 class="chapter-title">Full-Stack <em>Products</em></h2>
@@ -714,7 +1030,7 @@
         </div>
         <div class="proj-roles"><span>Frontend Developer</span></div>
       </div>
-      <p class="proj-desc">The professional visualization layer for the BLOBBLER trading pipeline — a five-page trading-intelligence terminal that shows analysts exactly why the system flagged each stock, step by step.</p>
+      <p class="proj-desc">The professional visualization layer for the StockBot trading pipeline — a five-page trading-intelligence terminal that shows analysts exactly why the system flagged each stock, step by step.</p>
       <ul class="proj-points">
         <li>Built in Next.js (App Router) + React 19 + Tailwind v4 + Recharts: live catalyst feed with 7 pipeline-stage indicators, catalyst detail pages with a 6-step decision timeline and VWAP band charts, an alerts center with outcome tagging (worked/failed), settings, and an audit console with raw JSON export.</li>
         <li>Delivered dockerized with 6 documentation files, a system sanity-checker script, and integration specs for 7 n8n webhook endpoints.</li>
@@ -790,7 +1106,7 @@
 </section>
 
 <!-- ═══ 03 HARDWARE ═══ -->
-<section class="chapter" id="hardware">
+<section class="chapter alt" id="hardware">
   <div class="container">
     <div class="chapter-num">Chapter 03 — Four Projects</div>
     <h2 class="chapter-title">IoT &amp; <em>Hardware</em></h2>
@@ -846,8 +1162,8 @@
       <div class="proj-head">
         <span class="proj-num">3.3</span>
         <div class="proj-title-wrap">
-          <h3 class="proj-title">VHSMO — Retro Instant-Share Camera <span class="badge venture">Product Design</span></h3>
-          <div class="proj-meta">Own Hardware Venture · <b>2025</b></div>
+          <h3 class="proj-title">Retro Instant-Share Camera <span class="badge venture">Product Design</span></h3>
+          <div class="proj-meta">Consumer Hardware Brand (Undisclosed) · <b>2025</b></div>
         </div>
         <div class="proj-roles"><span>Product Designer</span><span>Hardware Engineer</span></div>
       </div>
@@ -883,11 +1199,11 @@
 </section>
 
 <!-- ═══ 04 VENTURES & CONSULTING ═══ -->
-<section class="chapter alt" id="ventures">
+<section class="chapter" id="ventures">
   <div class="container">
-    <div class="chapter-num">Chapter 04 — Five Projects</div>
+    <div class="chapter-num">Chapter 04 — Three Projects</div>
     <h2 class="chapter-title">Ventures &amp; <em>Consulting</em></h2>
-    <p class="chapter-deck">The business side: an AI agency co-founded and built from scratch, deep competitive research, export market entry for a 60-year-old industrial group, and government procurement operations.</p>
+    <p class="chapter-deck">The business side: an AI agency co-founded and built from scratch, deep competitive research, and hands-on commerce operations.</p>
 
     <article class="project">
       <div class="proj-head">
@@ -938,46 +1254,6 @@
       <div class="proj-head">
         <span class="proj-num">4.3</span>
         <div class="proj-title-wrap">
-          <h3 class="proj-title">Ghani Himalayan Salt — Export Market Entry</h3>
-          <div class="proj-meta">Ghani Group (est. 1963) — Lahore · <b>2025</b></div>
-        </div>
-        <div class="proj-roles"><span>Export Consultant</span><span>Web Content Producer</span></div>
-      </div>
-      <p class="proj-desc">Market-entry consulting for one of Pakistan's oldest industrial groups entering B2B pink-salt export: platform strategy, compliance requirements, budget scenarios, and the web presence to match.</p>
-      <ul class="proj-points">
-        <li>Authored a 12-page B2B platform research report — Alibaba vs TradeIndia vs Global Sources with a scoring matrix, export licensing/FDA/Halal requirements, a 12-month implementation timeline, and three budget scenarios ($5.5K / $14K / $30K).</li>
-        <li>Produced the "Pink Salt Exports" website content from a 17-page company profile, plus operational Excel templates: export price calculation, commercial invoice, packing list.</li>
-      </ul>
-      <div class="stat-strip">
-        <div class="stat"><div class="stat-value">$59.7M</div><div class="stat-label">Pakistani pink-salt export market analyzed</div></div>
-        <div class="stat"><div class="stat-value">91</div><div class="stat-label">importing countries mapped</div></div>
-      </div>
-      <div class="stack-tags"><span>Market research</span><span>Export operations</span><span>B2B platforms</span><span>Web copy</span></div>
-    </article>
-
-    <article class="project">
-      <div class="proj-head">
-        <span class="proj-num">4.4</span>
-        <div class="proj-title-wrap">
-          <h3 class="proj-title">Public-Sector Medical Equipment Tenders</h3>
-          <div class="proj-meta">PKLI&amp;RC Lahore — Govt. of Punjab · <b>2025</b></div>
-        </div>
-        <div class="proj-roles"><span>Bid Researcher</span><span>Tender Operator</span></div>
-      </div>
-      <p class="proj-desc">Set up end-to-end capability to bid on Pakistani government procurement — registration, monitoring, and equipment sourcing against live hospital tenders.</p>
-      <ul class="proj-points">
-        <li>Built the process SOP: PPRA registration, e-PADS electronic bidding, and automated tender monitoring; sourced compliant ultrasound machines (GE, Siemens, Philips — $17.5K to $95K per unit) against a PKR 23.24M two-machine tender, plus a 132-piece surgical instruments lot.</li>
-      </ul>
-      <div class="stat-strip">
-        <div class="stat"><div class="stat-value">PKR 23.2M</div><div class="stat-label">tender value researched and sourced against</div></div>
-      </div>
-      <div class="stack-tags"><span>e-PADS</span><span>PPRA</span><span>Medical equipment sourcing</span><span>Bid operations</span></div>
-    </article>
-
-    <article class="project">
-      <div class="proj-head">
-        <span class="proj-num">4.5</span>
-        <div class="proj-title-wrap">
           <h3 class="proj-title">E-Commerce &amp; Physical Products</h3>
           <div class="proj-meta">Zytek · Click Print Fix · Trucking Dispatch Research · <b>2025</b></div>
         </div>
@@ -995,7 +1271,7 @@
 </section>
 
 <!-- ═══ 05 RESEARCH & EDUCATION ═══ -->
-<section class="chapter" id="research">
+<section class="chapter alt" id="research">
   <div class="container">
     <div class="chapter-num">Chapter 05 — Foundations</div>
     <h2 class="chapter-title">Research &amp; <em>Education</em></h2>
@@ -1040,9 +1316,7 @@
     <h2>Have a system that <em>should exist</em> but doesn't?</h2>
     <p class="hero-deck">I take on AI automation, full-stack, and hardware work — as an engineer, architect, or end-to-end consultant. The fastest way to find out if I can help is to ask.</p>
     <div class="contact-links">
-      <a class="primary" href="mailto:admin@miniboxdigital.com">admin@miniboxdigital.com</a>
-      <a href="https://github.com/dodo-2003" target="_blank" rel="noopener">GitHub ↗</a>
-      <a href="https://miniboxdigital.com" target="_blank" rel="noopener">Minibox Digital ↗</a>
+      <a class="primary" href="mailto:tajammuliqbal2010@gmail.com,admin@miniboxdigital.com">tajammuliqbal2010@gmail.com</a>
     </div>
   </div>
 </section>
@@ -1055,11 +1329,74 @@
 </footer>
 
 <script>
-  // Reveal-on-scroll for project cards
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Chapter headers get scroll-reveal automatically
+  document.querySelectorAll('.chapter-num, .chapter-title, .chapter-deck').forEach(el => el.classList.add('reveal'));
+
+  // Count-up animation: parses "43,220", "12.5×", "$0.25", "PKR 900K", "~8,000" etc.
+  function animateCount(el) {
+    const raw = el.textContent;
+    const m = raw.match(/^([^0-9]*)([0-9][0-9,]*(?:\.[0-9]+)?)([\s\S]*)$/);
+    if (!m) return;
+    const prefix = m[1], suffix = m[3];
+    const numStr = m[2].replace(/,/g, '');
+    const target = parseFloat(numStr);
+    if (!isFinite(target) || target === 0) return;
+    const decimals = (numStr.split('.')[1] || '').length;
+    const useCommas = m[2].includes(',');
+    const fmt = v => {
+      let s = v.toFixed(decimals);
+      if (useCommas) {
+        const p = s.split('.');
+        p[0] = p[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+        s = p.join('.');
+      }
+      return s;
+    };
+    if (reducedMotion) { el.textContent = prefix + fmt(target) + suffix; return; }
+    const dur = 1300, t0 = performance.now();
+    let done = false;
+    const tick = () => {
+      if (done) return;
+      const p = Math.min(1, (performance.now() - t0) / dur);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = prefix + fmt(target * eased) + suffix;
+      if (p < 1) requestAnimationFrame(tick); else done = true;
+    };
+    requestAnimationFrame(tick);
+    // Guarantee the final value even if rAF is throttled (background tabs)
+    setTimeout(() => { if (!done) { done = true; el.textContent = prefix + fmt(target) + suffix; } }, dur + 200);
+  }
+
+  // Big numbers keep their accent <em> suffix — animate only the text node
+  function animateBignum(el) {
+    const em = el.querySelector('em');
+    if (!em) { animateCount(el); return; }
+    const textNode = el.firstChild;
+    const holder = document.createElement('span');
+    holder.textContent = textNode.textContent;
+    el.replaceChild(holder, textNode);
+    animateCount(holder);
+  }
+
   const observer = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('visible');
+      e.target.querySelectorAll('.stat-value').forEach(animateCount);
+      if (e.target.classList.contains('bignum')) animateBignum(e.target.querySelector('.n'));
+      if (e.target.classList.contains('quad-wrap')) {
+        e.target.querySelectorAll('.quad-dot').forEach(d => d.classList.add('visible'));
+      }
+      observer.unobserve(e.target);
+    });
   }, { threshold: 0.08 });
-  document.querySelectorAll('.project').forEach(el => observer.observe(el));
+
+  document.querySelectorAll('.project, .reveal, .bignum').forEach(el => observer.observe(el));
+
+  // Hero meta counters run right after the load animation
+  setTimeout(() => document.querySelectorAll('.hero-meta .value').forEach(animateCount), reducedMotion ? 0 : 500);
 </script>
 
 </body>
