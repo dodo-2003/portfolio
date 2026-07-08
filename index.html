@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tajammul Iqbal — AI Automation Engineer, Full-Stack Developer, IoT Hardware Designer</title>
+<meta name="description" content="Portfolio of Tajammul Iqbal — AI voice agents, trading systems, full-stack dashboards, and fab-ready circuit boards. 20+ documented projects across the US, Australia, the Gulf, and Pakistan.">
+<meta property="og:title" content="Tajammul Iqbal — Portfolio">
+<meta property="og:description" content="AI agents, dashboards & circuit boards. An indexed archive of 20+ real projects with real numbers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,300;1,9..144,400&family=JetBrains+Mono:wght@400;500;600&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #faf7f2;
+    --bg-alt: #f3ede3;
+    --ink: #1a1a1a;
+    --ink-soft: #4a4a4a;
+    --ink-mute: #8a8580;
+    --line: #2a2624;
+    --line-soft: #d8d2c5;
+    --accent: #d24317;
+    --accent-soft: #f4d4c5;
+    --gold: #b88a3a;
+    --green: #4a6b3a;
+    --paper: #ffffff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  section[id], article[id] { scroll-margin-top: 90px; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter Tight', -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    background-image:
+      radial-gradient(ellipse 800px 400px at 80% 0%, rgba(210, 67, 23, 0.04), transparent),
+      radial-gradient(ellipse 600px 300px at 0% 60%, rgba(184, 138, 58, 0.04), transparent);
+  }
+
+  .container { max-width: 1180px; margin: 0 auto; padding: 0 32px; }
+
+  ::selection { background: var(--accent-soft); }
+
+  /* ─── HEADER ─── */
+  header {
+    border-bottom: 1px solid var(--line);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(8px);
+    background: rgba(250, 247, 242, 0.92);
+  }
+  .header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .logo {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 22px;
+    letter-spacing: -0.02em;
+    text-decoration: none;
+    color: var(--ink);
+  }
+  .logo .dot { color: var(--accent); }
+  .header-nav {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+  }
+  .header-nav a {
+    margin-left: 24px;
+    color: var(--ink-mute);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .header-nav a:hover { color: var(--accent); }
+
+  /* ─── HERO ─── */
+  .hero {
+    padding: 110px 0 72px;
+    border-bottom: 1px solid var(--line);
+  }
+  .eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--accent);
+    margin-bottom: 32px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .eyebrow::before {
+    content: '';
+    width: 32px;
+    height: 1px;
+    background: var(--accent);
+  }
+  .hero h1 {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-size: clamp(44px, 7.4vw, 92px);
+    line-height: 0.98;
+    letter-spacing: -0.03em;
+    margin-bottom: 32px;
+  }
+  .hero h1 em {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--accent);
+  }
+  .hero-deck {
+    font-family: 'Fraunces', serif;
+    font-size: 21px;
+    line-height: 1.45;
+    color: var(--ink-soft);
+    max-width: 740px;
+  }
+  .hero-roles {
+    margin-top: 28px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .role-chip {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    padding: 7px 14px;
+    border: 1px solid var(--line-soft);
+    border-radius: 100px;
+    color: var(--ink-soft);
+    background: var(--paper);
+  }
+  .hero-meta {
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 32px;
+    padding-top: 32px;
+    border-top: 1px solid var(--line-soft);
+  }
+  .meta-item .label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--ink-mute);
+    margin-bottom: 8px;
+  }
+  .meta-item .value {
+    font-family: 'Fraunces', serif;
+    font-size: 26px;
+    color: var(--ink);
+  }
+  .meta-item .value small {
+    font-size: 14px;
+    color: var(--ink-mute);
+    font-family: 'Inter Tight', sans-serif;
+  }
+
+  /* ─── TOC ─── */
+  .toc { padding: 64px 0; border-bottom: 1px solid var(--line); }
+  .toc-title {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--ink-mute);
+    margin-bottom: 24px;
+  }
+  .toc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    border-top: 1px solid var(--line-soft);
+  }
+  .toc-item {
+    padding: 20px 8px 20px 0;
+    border-bottom: 1px solid var(--line-soft);
+    display: flex;
+    gap: 20px;
+    text-decoration: none;
+    color: var(--ink);
+    transition: background 0.2s, padding 0.2s;
+  }
+  .toc-item:hover { background: var(--bg-alt); padding-left: 12px; }
+  .toc-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--accent);
+    min-width: 32px;
+    padding-top: 4px;
+  }
+  .toc-text { font-family: 'Fraunces', serif; font-size: 17px; font-weight: 500; }
+  .toc-text small {
+    display: block;
+    font-family: 'Inter Tight', sans-serif;
+    font-size: 13px;
+    color: var(--ink-mute);
+    font-weight: 400;
+    margin-top: 4px;
+  }
+
+  /* ─── CHAPTERS ─── */
+  section.chapter { padding: 96px 0; border-bottom: 1px solid var(--line); }
+  section.chapter.alt { background: var(--bg-alt); }
+  .chapter-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--accent);
+    margin-bottom: 16px;
+  }
+  .chapter-title {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-size: clamp(34px, 5vw, 56px);
+    line-height: 1.05;
+    letter-spacing: -0.025em;
+    margin-bottom: 20px;
+  }
+  .chapter-title em { font-style: italic; color: var(--accent); }
+  .chapter-deck {
+    font-family: 'Fraunces', serif;
+    font-size: 19px;
+    line-height: 1.45;
+    color: var(--ink-soft);
+    max-width: 720px;
+    margin-bottom: 24px;
+  }
+
+  /* ─── PROJECT BLOCKS ─── */
+  .project {
+    margin-top: 56px;
+    background: var(--paper);
+    border: 1px solid var(--line-soft);
+    border-radius: 4px;
+    padding: 40px;
+    transition: border-color 0.25s;
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.6s ease, transform 0.6s ease, border-color 0.25s;
+  }
+  .project.visible { opacity: 1; transform: none; }
+  .project:hover { border-color: var(--accent); }
+  .proj-head {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  .proj-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--accent);
+    letter-spacing: 0.1em;
+    padding-top: 8px;
+    min-width: 44px;
+  }
+  .proj-title-wrap { flex: 1; min-width: 260px; }
+  .proj-title {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 27px;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+  }
+  .proj-meta {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--ink-mute);
+    margin-top: 8px;
+  }
+  .proj-meta b { color: var(--gold); font-weight: 500; }
+  .proj-roles { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 6px; }
+  .proj-roles span {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 5px 10px;
+    background: var(--bg-alt);
+    border: 1px solid var(--line-soft);
+    border-radius: 100px;
+    color: var(--ink-soft);
+    white-space: nowrap;
+  }
+  .proj-desc {
+    color: var(--ink-soft);
+    max-width: 760px;
+    margin-bottom: 18px;
+  }
+  .proj-desc strong { color: var(--ink); }
+  .proj-points {
+    list-style: none;
+    max-width: 780px;
+    margin-bottom: 8px;
+  }
+  .proj-points li {
+    padding: 9px 0 9px 26px;
+    position: relative;
+    font-size: 14.5px;
+    color: var(--ink-soft);
+    border-bottom: 1px dashed var(--line-soft);
+  }
+  .proj-points li:last-child { border-bottom: none; }
+  .proj-points li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+  }
+  .proj-points strong { color: var(--ink); font-weight: 600; }
+
+  .stat-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1px;
+    background: var(--line-soft);
+    border: 1px solid var(--line-soft);
+    margin: 22px 0;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .stat { background: var(--bg); padding: 16px 18px; }
+  .stat-value {
+    font-family: 'Fraunces', serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--accent);
+    line-height: 1.1;
+  }
+  .stat-label {
+    font-size: 12px;
+    color: var(--ink-mute);
+    margin-top: 4px;
+    line-height: 1.35;
+  }
+
+  .stack-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 18px; }
+  .stack-tags span {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    padding: 4px 10px;
+    background: var(--bg);
+    border: 1px solid var(--line-soft);
+    border-radius: 3px;
+    color: var(--ink-soft);
+  }
+
+  .badge {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 4px 10px;
+    border-radius: 100px;
+    margin-left: 10px;
+    vertical-align: middle;
+  }
+  .badge.shipped { background: rgba(74,107,58,0.1); color: var(--green); border: 1px solid rgba(74,107,58,0.3); }
+  .badge.scoped { background: rgba(184,138,58,0.1); color: var(--gold); border: 1px solid rgba(184,138,58,0.35); }
+  .badge.venture { background: rgba(210,67,23,0.07); color: var(--accent); border: 1px solid rgba(210,67,23,0.3); }
+
+  /* ─── ABOUT / CONTACT ─── */
+  .about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-top: 48px;
+  }
+  .about-card {
+    background: var(--paper);
+    border: 1px solid var(--line-soft);
+    padding: 28px;
+    border-radius: 4px;
+  }
+  .about-card h4 {
+    font-family: 'Fraunces', serif;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  .about-card p { font-size: 14px; color: var(--ink-soft); }
+
+  .contact { padding: 110px 0; text-align: left; }
+  .contact h2 {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-size: clamp(38px, 6vw, 72px);
+    letter-spacing: -0.03em;
+    line-height: 1.02;
+    margin-bottom: 28px;
+  }
+  .contact h2 em { font-style: italic; color: var(--accent); font-weight: 300; }
+  .contact-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
+  .contact-links a {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    text-decoration: none;
+    padding: 14px 26px;
+    border: 1px solid var(--line);
+    border-radius: 100px;
+    color: var(--ink);
+    transition: all 0.2s;
+  }
+  .contact-links a:hover { background: var(--ink); color: var(--bg); }
+  .contact-links a.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .contact-links a.primary:hover { background: var(--ink); border-color: var(--ink); }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 28px 0;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--ink-mute);
+  }
+  .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+  @media (max-width: 640px) {
+    .project { padding: 26px 20px; }
+    .proj-num { min-width: auto; }
+    section.chapter { padding: 64px 0; }
+    .hero { padding: 72px 0 56px; }
+    header { position: static; padding: 16px 0; }
+    section[id], article[id] { scroll-margin-top: 16px; }
+    .header-nav { display: flex; flex-wrap: wrap; gap: 12px 0; }
+    .header-nav a { margin-left: 0; margin-right: 18px; font-size: 10px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container header-inner">
+    <a class="logo" href="#top">tajammul<span class="dot">.</span></a>
+    <nav class="header-nav">
+      <a href="#ai">AI Systems</a>
+      <a href="#fullstack">Full-Stack</a>
+      <a href="#hardware">Hardware</a>
+      <a href="#ventures">Ventures</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="top">
+  <div class="container">
+    <div class="eyebrow">Portfolio — Tajammul Iqbal — Lahore, PK</div>
+    <h1>AI agents, dashboards &amp; <em>circuit boards.</em></h1>
+    <p class="hero-deck">I design and ship complete systems — voice AI that makes 8,000 calls a day, trading pipelines that read the news in real time, dashboards that replace whole workflows, and wearable hardware taken from schematic to fab-ready Gerbers. This page is the full index of that work, with the real numbers.</p>
+    <div class="hero-roles">
+      <span class="role-chip">AI Automation Engineer</span>
+      <span class="role-chip">Full-Stack Developer</span>
+      <span class="role-chip">IoT Hardware Designer</span>
+      <span class="role-chip">Solutions Architect</span>
+      <span class="role-chip">Co-Founder — Minibox Digital</span>
+    </div>
+    <div class="hero-meta">
+      <div class="meta-item"><div class="label">Projects indexed</div><div class="value">23</div></div>
+      <div class="meta-item"><div class="label">Production n8n workflows</div><div class="value">60+</div></div>
+      <div class="meta-item"><div class="label">PCB revisions to fab</div><div class="value">3</div></div>
+      <div class="meta-item"><div class="label">Markets served</div><div class="value">US · AU · UAE · PK</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TOC ═══ -->
+<section class="toc">
+  <div class="container">
+    <div class="toc-title">Index of Work</div>
+    <div class="toc-grid">
+      <a class="toc-item" href="#ai"><span class="toc-num">01</span><span class="toc-text">AI &amp; Automation Systems<small>Voice agents, trading pipelines, multi-agent orchestration — 6 projects</small></span></a>
+      <a class="toc-item" href="#fullstack"><span class="toc-num">02</span><span class="toc-text">Full-Stack Products<small>Dashboards, platforms, mobile apps — 6 projects</small></span></a>
+      <a class="toc-item" href="#hardware"><span class="toc-num">03</span><span class="toc-text">IoT &amp; Hardware<small>Wearables, industrial sensors, product design — 4 projects</small></span></a>
+      <a class="toc-item" href="#ventures"><span class="toc-num">04</span><span class="toc-text">Ventures &amp; Consulting<small>Agency, research, market entry, operations — 5 projects</small></span></a>
+      <a class="toc-item" href="#research"><span class="toc-num">05</span><span class="toc-text">Research &amp; Education<small>ML coursework, capstone, product discovery — 2 entries</small></span></a>
+      <a class="toc-item" href="#contact"><span class="toc-num">06</span><span class="toc-text">Work With Me<small>Contact, availability, links</small></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 01 AI & AUTOMATION ═══ -->
+<section class="chapter" id="ai">
+  <div class="container">
+    <div class="chapter-num">Chapter 01 — Six Projects</div>
+    <h2 class="chapter-title">AI &amp; Automation <em>Systems</em></h2>
+    <p class="chapter-deck">Voice agents that qualify leads on live phone calls. Pipelines that read financial news and score trades in minutes. Multi-agent assistants running real operations. Built with n8n, LangChain, and whichever LLM fits the task.</p>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">1.1</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">AI Outbound Dialer <span class="badge shipped">Deployed</span></h3>
+          <div class="proj-meta">MaxoBiz / SysMD — US Medical Billing &amp; RCM · <b>2026</b> · Sugar Land, TX</div>
+        </div>
+        <div class="proj-roles"><span>AI Engineer</span><span>Solutions Architect</span></div>
+      </div>
+      <p class="proj-desc">A medical billing company's five human cold-callers could reach ~2,250 conversations a month. I analyzed three months of their call data, then designed and built a self-hosted AI dialer that does the same qualification work at <strong>12.5× the volume for roughly 1/8th the cost per connect</strong>.</p>
+      <ul class="proj-points">
+        <li>Built the voice agent <strong>"Alex"</strong> on Vapi — Deepgram Flux STT, Claude Haiku 4.5 reasoning, ElevenLabs voice — with full system prompt, objection handling, voicemail detection, and structured-output JSON for every call.</li>
+        <li>Engineered the dialing backbone in n8n: atomic lead-claiming, TCPA call-hour checks per US timezone, DNC exclusion, idempotent webhooks, and a full lead state machine (raw → queued → calling → qualified/DNC).</li>
+        <li>Built the ops dashboard in Flask + PostgreSQL 16: KPIs, call transcripts with recordings and itemized per-call cost, xlsx lead upload, one-click campaign start. Deployed via Docker Compose + Cloudflare Tunnel.</li>
+        <li>Added a weekly n8n pipeline that ingests the CMS NPPES registry — downloads, filters Entity Type 2 providers, and emails fresh lead files to the team automatically.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">12.5×</div><div class="stat-label">projected call volume vs 5-person human team</div></div>
+        <div class="stat"><div class="stat-value">$0.25</div><div class="stat-label">per connected call, vs $0.89–1.11 human</div></div>
+        <div class="stat"><div class="stat-value">43,220</div><div class="stat-label">baseline calls analyzed (3 months, 16% answer rate)</div></div>
+        <div class="stat"><div class="stat-value">~8,000</div><div class="stat-label">dials per day at 10 concurrent calls</div></div>
+      </div>
+      <div class="stack-tags"><span>Vapi</span><span>Claude Haiku 4.5</span><span>Deepgram</span><span>ElevenLabs</span><span>n8n</span><span>Flask</span><span>PostgreSQL 16</span><span>Docker</span><span>Twilio</span><span>Cloudflare Tunnel</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">1.2</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">BLOBBLER — Biotech Catalyst Trading System <span class="badge shipped">v2.0 Delivered</span></h3>
+          <div class="proj-meta">T-Zone (Esports-Tzone) — Dubai · <b>2025–2026</b></div>
+        </div>
+        <div class="proj-roles"><span>System Architect</span><span>Automation Engineer</span><span>Technical Writer</span></div>
+      </div>
+      <p class="proj-desc">A real-time decision-support system that watches biotech newswires, detects market catalysts (FDA approvals, trial results, M&amp;A), and produces AI trade recommendations within minutes of a press release — targeting low-float microcap stocks where catalysts move prices fast.</p>
+      <ul class="proj-points">
+        <li>Built a <strong>5-stage pipeline across ~12 n8n workflows</strong>: 1-minute RSS polling of PRNewswire / GlobeNewswire / BusinessWire with GUID dedup and regex ticker extraction → FinBERT sentiment analysis → event classification → trade eligibility via Alpaca quote spreads → VWAP ±1σ/±2σ bands + Gemini BUY/HOLD/AVOID scoring with rule-based fallback.</li>
+        <li>Added an AI ticker-correction workflow: 70–80% of tickers validate instantly, the ambiguous 20–30% get corrected by Gemini (e.g., medical acronym HLHS → actual ticker LGVN).</li>
+        <li>Engineered the trade filters: relative volume ≥ 4.0 in the first 5 minutes, spread tiers ≤0.30% preferred / ≤0.80% acceptable, sentiment confidence ≥ 0.55.</li>
+        <li>Wrote a 1,800-line setup guide, full technical documentation, and an honest production-limitations report for the client; production deploy on Ubuntu with Docker, Nginx, and HTTPS.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">60s</div><div class="stat-label">news polling cadence, press release to scored trade in ~5 min</div></div>
+        <div class="stat"><div class="stat-value">~12</div><div class="stat-label">n8n workflows across 5 pipeline stages</div></div>
+        <div class="stat"><div class="stat-value">7</div><div class="stat-label">catalyst event classes (FDA, trials, M&amp;A, financing…)</div></div>
+        <div class="stat"><div class="stat-value">2</div><div class="stat-label">major versions delivered with formal docs</div></div>
+      </div>
+      <div class="stack-tags"><span>n8n</span><span>FinBERT</span><span>Google Gemini</span><span>Alpaca Markets</span><span>HuggingFace</span><span>Docker</span><span>Nginx</span><span>Supabase/PostgreSQL</span><span>Telegram/Discord APIs</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">1.3</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">Voice AI SDR for Compliance Sales <span class="badge scoped">Architected</span></h3>
+          <div class="proj-meta">Shufti — AML Watcher (Identity Verification / AML) · <b>2025</b></div>
+        </div>
+        <div class="proj-roles"><span>Solutions Architect</span><span>Proposal Author</span></div>
+      </div>
+      <p class="proj-desc">Designed a fully autonomous outbound voice-AI SDR system for an AML compliance product — lead qualification, scoring, calendar booking, and CRM sync with zero human touch — delivered as an enterprise proposal with a week-by-week engineering plan.</p>
+      <ul class="proj-points">
+        <li>Architected the full stack: Vapi/Retell voice layer with compliance guardrails and acoustic voicemail detection, a weighted BANT qualification engine scoring leads in real time, atomic calendar-slot arbitration, and a bidirectional CRM webhook mesh with idempotency keys and replay logic.</li>
+        <li>Specced the QA and launch program: 50–100 scripted test scenarios, A/B testing framework, guardrail hardening, and a one-week hypercare window.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">200–500</div><div class="stat-label">outbound calls/day designed capacity</div></div>
+        <div class="stat"><div class="stat-value">&lt;500ms</div><div class="stat-label">target voice latency</div></div>
+        <div class="stat"><div class="stat-value">50–70%</div><div class="stat-label">projected SDR workload reduction</div></div>
+        <div class="stat"><div class="stat-value">6–7 wks</div><div class="stat-label">delivery plan, phase by phase</div></div>
+      </div>
+      <div class="stack-tags"><span>Vapi / Retell</span><span>GPT-4 class LLMs</span><span>Salesforce / HubSpot</span><span>Cal.com</span><span>Twilio</span><span>n8n / Make</span><span>RAG knowledge base</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">1.4</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">Inner Council — AI Audio Product Pipeline <span class="badge shipped">Shipped</span></h3>
+          <div class="proj-meta">Inner Council (Freelance Client) · <b>2025</b></div>
+        </div>
+        <div class="proj-roles"><span>Automation Engineer</span></div>
+      </div>
+      <p class="proj-desc">A paid product that runs itself: a customer pays via Stripe, and minutes later receives a personalized AI life-coaching audio — script written by GPT-4o, voiced by ElevenLabs, mixed with music, and delivered by email. <strong>Zero human touch from payment to delivery.</strong></p>
+      <ul class="proj-points">
+        <li>Built the 19-node n8n pipeline: Stripe webhook → 14 intake fields extracted → GPT-4o writes the coaching script with an engineered prompt structure → ElevenLabs TTS → AWS S3 → Creatomate mixes voice with a looped music bed at 12% volume → Google Sheets order log → branded SendGrid delivery email.</li>
+        <li>Added a separate error-trigger workflow that alerts the owner with the failed node, error message, and refund note — so failures never silently eat an order.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">19</div><div class="stat-label">nodes, payment to inbox, fully unattended</div></div>
+        <div class="stat"><div class="stat-value">$27–147</div><div class="stat-label">product tiers automated (3 to 20-minute audios)</div></div>
+        <div class="stat"><div class="stat-value">6×5</div><div class="stat-label">voice options × music tracks handled dynamically</div></div>
+      </div>
+      <div class="stack-tags"><span>n8n</span><span>Stripe</span><span>GPT-4o</span><span>ElevenLabs</span><span>AWS S3</span><span>Creatomate</span><span>SendGrid</span><span>Google Sheets</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">1.5</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">Xavier — AI Operations Manager <span class="badge shipped">Deployed</span></h3>
+          <div class="proj-meta">Event-Operations Client · <b>2025</b></div>
+        </div>
+        <div class="proj-roles"><span>AI Agent Developer</span></div>
+      </div>
+      <p class="proj-desc">A conversational operations manager for an events team: staff talk to Xavier in plain language, and it creates tasks, updates them, sends emails, and writes management reports — all against a live Notion workspace.</p>
+      <ul class="proj-points">
+        <li>Built 5 n8n workflows (~42 nodes): a Gemini intent classifier routes each message to one of four LangChain agents — Task Creator, Notion Updater, Report Generator, Mail Sender — backed by reusable sub-workflows with defensive payload validation.</li>
+        <li>Scheduled intelligence: daily 9am priority digests and Friday weekly reports (accomplishments, roadblocks with inferred blockers, strategic goals) generated automatically from Notion data.</li>
+        <li>Later sanitized and productized it as the "MiniBox Notion Operations Assistant" template for the n8n creators marketplace.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">5</div><div class="stat-label">workflows, 4 routed AI agents</div></div>
+        <div class="stat"><div class="stat-value">9</div><div class="stat-label">operational workstreams managed (finance, logistics, sponsorships…)</div></div>
+        <div class="stat"><div class="stat-value">2</div><div class="stat-label">scheduled AI reports — daily and weekly</div></div>
+      </div>
+      <div class="stack-tags"><span>n8n</span><span>Google Gemini</span><span>LangChain agents</span><span>Notion API</span><span>Gmail API</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">1.6</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">Lingwa — Culturally-Aware Healthcare Chatbot <span class="badge scoped">Scoped</span></h3>
+          <div class="proj-meta">Australian Healthcare Platform (via UK) · <b>2026</b> · with partner Sufi</div>
+        </div>
+        <div class="proj-roles"><span>Technical Consultant</span><span>AI Architect</span></div>
+      </div>
+      <p class="proj-desc">Scoped the AI architecture for a multilingual healthcare chatbot that doesn't just translate — it adapts tone by age, gender, and cultural respect-register (formal address for elders, appropriate registers per language), as a module of a production Australian healthcare platform.</p>
+      <ul class="proj-points">
+        <li>Led the technical scoping call: RAG over LangChain with vector search, a <strong>self-hosted fine-tuned open-source model (Gemma/DeepSeek) on GCP Vertex AI</strong> — because Australian data-sovereignty rules bar external AI APIs entirely.</li>
+        <li>Designed for 9 languages rolling out one at a time (Arabic and Urdu first), delivered as a standalone Kubernetes microservice consumed by web and mobile teams.</li>
+        <li>Built a Whisper transcription + custom HTML transcript-viewer tool to process and present the meeting itself.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">9</div><div class="stat-label">languages in rollout plan</div></div>
+        <div class="stat"><div class="stat-value">100%</div><div class="stat-label">data residency in Australia — no external AI APIs</div></div>
+      </div>
+      <div class="stack-tags"><span>GCP Vertex AI</span><span>LangChain</span><span>RAG</span><span>Gemma / DeepSeek</span><span>Kubernetes</span><span>Whisper</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- ═══ 02 FULL-STACK ═══ -->
+<section class="chapter alt" id="fullstack">
+  <div class="container">
+    <div class="chapter-num">Chapter 02 — Six Projects</div>
+    <h2 class="chapter-title">Full-Stack <em>Products</em></h2>
+    <p class="chapter-deck">Dashboards, platforms, and apps — including one built on an API that officially doesn't exist, until I reverse-engineered it from browser traffic.</p>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">2.1</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">Fast Track — Delivery Verification Dashboard <span class="badge shipped">Built</span></h3>
+          <div class="proj-meta">US Last-Mile Delivery Partner (OnTrac routes, Connecticut) · <b>2026</b></div>
+        </div>
+        <div class="proj-roles"><span>Full-Stack Developer</span><span>API Reverse-Engineer</span><span>Consultant</span></div>
+      </div>
+      <p class="proj-desc">A delivery company had 5–7 staff manually verifying ~1,500 parcels a day across four disconnected tools — a carrier portal, driver Excels, Google Maps, and a messaging app. I ran discovery, wrote the proposal, and built the single dashboard that replaced the whole workflow.</p>
+      <ul class="proj-points">
+        <li><strong>Reverse-engineered OnTrac's private Fast Track API</strong> from live browser traffic: documented the OAuth2/OIDC + PKCE flow (rotating refresh tokens, 2-hour TTL), 4 REST endpoints, the complete 79-field package object, status-code semantics, GPS capture mechanics, and POD photo hosting — delivered as a formal technical discovery report.</li>
+        <li>Built the backend in Node.js/Express + PostgreSQL: JWT auth, CSV/xlsx ingestion joining three data sources on tracking number, and a node-cron poller hitting the carrier API every ~30 seconds for live statuses and proof-of-delivery photos.</li>
+        <li>Built the React 18 + Tailwind frontend: live parcel table with inline POD photos, embedded GPS + address-crosscheck maps, one-click customer contact, and a per-parcel verification workflow. Railway deployment config included.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">1,500</div><div class="stat-label">parcels/day verified — 4 tools collapsed into 1</div></div>
+        <div class="stat"><div class="stat-value">79</div><div class="stat-label">API fields mapped from scratch</div></div>
+        <div class="stat"><div class="stat-value">2</div><div class="stat-label">API calls per parcel — whole integration</div></div>
+        <div class="stat"><div class="stat-value">~30s</div><div class="stat-label">live polling cadence</div></div>
+      </div>
+      <div class="stack-tags"><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>React 18</span><span>Vite</span><span>Tailwind</span><span>OAuth2/PKCE</span><span>node-cron</span><span>SheetJS</span><span>Railway</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">2.2</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">MaxoScribe — Meeting Transcription Platform <span class="badge shipped">Built</span></h3>
+          <div class="proj-meta">MaxoBiz / SysMD · <b>2026</b></div>
+        </div>
+        <div class="proj-roles"><span>Full-Stack Developer</span><span>Product Engineer</span></div>
+      </div>
+      <p class="proj-desc">A self-hosted Fathom alternative: records Google Meet calls, transcribes them locally, and produces AI meeting notes — built when the off-the-shelf options cost more per hour than the whole server does per month.</p>
+      <ul class="proj-points">
+        <li>Built the platform: FastAPI + JWT auth, Redis/RQ background workers, <strong>self-hosted faster-whisper</strong> transcription, Claude-generated notes (summary, action items, key points), React web dashboard, and a Flutter Android app.</li>
+        <li>Engineered a <strong>self-built Google Meet recording bot</strong> — Playwright driving headless Chromium with PulseAudio capture inside Docker — replacing $0.70–1.00/hr commercial bot APIs with a $0 in-house one.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">€14/mo</div><div class="stat-label">total hosting — vs per-hour SaaS pricing</div></div>
+        <div class="stat"><div class="stat-value">$0.01–0.03</div><div class="stat-label">AI cost per meeting's notes</div></div>
+        <div class="stat"><div class="stat-value">2</div><div class="stat-label">clients — web + native Android</div></div>
+      </div>
+      <div class="stack-tags"><span>FastAPI</span><span>faster-whisper</span><span>Claude API</span><span>Redis/RQ</span><span>Playwright</span><span>Flutter</span><span>React</span><span>PostgreSQL 16</span><span>Docker Compose</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">2.3</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">Catalyst Intelligence Dashboard <span class="badge shipped">Delivered</span></h3>
+          <div class="proj-meta">T-Zone · <b>2026</b></div>
+        </div>
+        <div class="proj-roles"><span>Frontend Developer</span></div>
+      </div>
+      <p class="proj-desc">The professional visualization layer for the BLOBBLER trading pipeline — a five-page trading-intelligence terminal that shows analysts exactly why the system flagged each stock, step by step.</p>
+      <ul class="proj-points">
+        <li>Built in Next.js (App Router) + React 19 + Tailwind v4 + Recharts: live catalyst feed with 7 pipeline-stage indicators, catalyst detail pages with a 6-step decision timeline and VWAP band charts, an alerts center with outcome tagging (worked/failed), settings, and an audit console with raw JSON export.</li>
+        <li>Delivered dockerized with 6 documentation files, a system sanity-checker script, and integration specs for 7 n8n webhook endpoints.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">5,000+</div><div class="stat-label">lines of code, 15+ components, 5 pages</div></div>
+        <div class="stat"><div class="stat-value">7</div><div class="stat-label">webhook endpoints integrated</div></div>
+        <div class="stat"><div class="stat-value">4</div><div class="stat-label">responsive breakpoints, 1920px to 375px</div></div>
+      </div>
+      <div class="stack-tags"><span>Next.js</span><span>React 19</span><span>TypeScript</span><span>Tailwind v4</span><span>Recharts</span><span>Docker</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">2.4</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">Crypto Trading Platform MVP <span class="badge scoped">Proposed</span></h3>
+          <div class="proj-meta">Client "Bran" · <b>April 2026</b></div>
+        </div>
+        <div class="proj-roles"><span>Full-Stack Developer</span><span>Proposal Author</span></div>
+      </div>
+      <p class="proj-desc">A complete 12-screen virtual-money crypto trading platform, specced and priced as a fixed-milestone engagement: live-style charts, four order types, portfolio tracking, and an admin panel.</p>
+      <ul class="proj-points">
+        <li>Architecture: Next.js + Tailwind + TradingView Lightweight Charts frontend, Node/Express REST API, PostgreSQL, JWT + Google OAuth, Binance public market data (BTC/ETH/SOL with 1-year history), deployed on Vercel + Railway.</li>
+        <li>Commercial structure: $3,500 fixed across 4 equal milestones, 8-week timeline, 2 revision rounds per milestone, 2 weeks free post-handover fixes, IP transfer on final payment.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">12</div><div class="stat-label">screens, auth to admin panel</div></div>
+        <div class="stat"><div class="stat-value">4</div><div class="stat-label">order types: market, limit, stop-loss, take-profit</div></div>
+        <div class="stat"><div class="stat-value">8 wks</div><div class="stat-label">fixed timeline, milestone-based</div></div>
+      </div>
+      <div class="stack-tags"><span>Next.js</span><span>TradingView Charts</span><span>Node/Express</span><span>PostgreSQL</span><span>Binance API</span><span>Google OAuth</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">2.5</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">CuroSor — Offline EMR for Clinics <span class="badge shipped">Built</span></h3>
+          <div class="proj-meta">Healthcare Systems Assignment · <b>2025</b></div>
+        </div>
+        <div class="proj-roles"><span>Frontend Developer</span></div>
+      </div>
+      <p class="proj-desc">A dead-simple electronic medical records tool for non-technical clinic staff — a single self-contained HTML file that runs fully offline, built for a healthcare platform targeting 1,500+ primary facilities.</p>
+      <ul class="proj-points">
+        <li>Patient registration with national-ID primary keys, vitals recording with clinical validation ranges, chronological visit history, and <strong>automatic abnormal-vitals red flags</strong> (BP &gt;140/90, temp &gt;38.5°C, pulse outside 60–100).</li>
+        <li>React 18 + Tailwind via CDN with in-browser JSX, localStorage persistence handling 1,000+ patient records, mobile-first down to 360px — zero install, zero backend, zero internet required.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">1</div><div class="stat-label">file — the entire application</div></div>
+        <div class="stat"><div class="stat-value">1,000+</div><div class="stat-label">patient records handled offline</div></div>
+      </div>
+      <div class="stack-tags"><span>React 18</span><span>Tailwind</span><span>localStorage</span><span>AI-assisted (Cursor)</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">2.6</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">Spend Savvy — Deals &amp; Finance App <span class="badge venture">Prototype</span></h3>
+          <div class="proj-meta">Own Product · <b>2025</b></div>
+        </div>
+        <div class="proj-roles"><span>Mobile Developer</span><span>UI Designer</span></div>
+      </div>
+      <p class="proj-desc">A consumer mobile app prototype blending local deals discovery with personal-finance tracking — designed from wireframes to hi-fi UI, then built as a working React Native prototype.</p>
+      <ul class="proj-points">
+        <li>React Native (Expo 50) with Firebase Auth + Firestore: full expense/budget/category service layer, deals-by-location home screen, search, card management, and location detail pages; Formik + Yup form validation throughout.</li>
+        <li>Designed the complete UI first — wireframes and high-fidelity screens for onboarding, home, and card management.</li>
+      </ul>
+      <div class="stack-tags"><span>React Native</span><span>Expo</span><span>Firebase</span><span>Firestore</span><span>TypeScript</span><span>Figma-style wireframing</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- ═══ 03 HARDWARE ═══ -->
+<section class="chapter" id="hardware">
+  <div class="container">
+    <div class="chapter-num">Chapter 03 — Four Projects</div>
+    <h2 class="chapter-title">IoT &amp; <em>Hardware</em></h2>
+    <p class="chapter-deck">Not just software. Schematics, PCB layouts, BOMs, and fab-ready Gerbers — hardware designed in EasyEDA, manufactured through JLCPCB, deployed in real industrial plants.</p>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">3.1</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">AI Meeting Voice Recorder — Wearable <span class="badge shipped">2 PCB Revisions</span></h3>
+          <div class="proj-meta">T-Zone Venture — Target: European Market · <b>2025–2026</b></div>
+        </div>
+        <div class="proj-roles"><span>Hardware Lead</span><span>Product Engineer</span></div>
+      </div>
+      <p class="proj-desc">A standalone wearable that records 7–8 hours of meetings with no phone, no Bluetooth, no internet — then uploads over Wi-Fi to a server where AI transcribes everything into a searchable app ("when did I discuss X, and with whom?").</p>
+      <ul class="proj-points">
+        <li>Designed <strong>two complete fab-ready PCB revisions in EasyEDA</strong> — full schematics, layouts, Gerbers, and LCSC-sourced BOMs for JLCPCB manufacture.</li>
+        <li>V1: ESP32-S3, INMP441 I2S MEMS microphone, microSD storage, USB-C, LiPo charge/boost power path. V2: dual microphones, DS3231 RTC for timestamping, TP4056 charging at 580mA, LM3671 buck for battery efficiency, vibration-motor haptics, ESD protection.</li>
+        <li>Coordinated a parallel chip-down reference design (bare ESP32-S3R8, SPI flash, PDM mic, U.FL antenna) with a second hardware engineer; drove the MVP plan toward an investor pitch trip to Austria.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">7–8 hrs</div><div class="stat-label">continuous recording, fully offline</div></div>
+        <div class="stat"><div class="stat-value">2</div><div class="stat-label">full PCB revisions to fab-ready Gerbers</div></div>
+        <div class="stat"><div class="stat-value">$80</div><div class="stat-label">target retail price point</div></div>
+      </div>
+      <div class="stack-tags"><span>ESP32-S3</span><span>I2S/PDM MEMS mics</span><span>EasyEDA</span><span>JLCPCB</span><span>LiPo power design</span><span>DS3231 RTC</span><span>Whisper (server-side)</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">3.2</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">Nestlé Warehouse Sensor Network <span class="badge shipped">Engineered</span></h3>
+          <div class="proj-meta">Nestlé Pakistan — Sheikhupura Plant · <b>2025</b> · with ZSTronics &amp; Mian Shoaib</div>
+        </div>
+        <div class="proj-roles"><span>IoT Solutions Engineer</span><span>Procurement Lead</span></div>
+      </div>
+      <p class="proj-desc">Industrial temperature &amp; humidity monitoring across an entire Nestlé plant: 102 sensors in 17 warehouses, custom-designed hardware, local display panels, and networked data to a central server — specced, designed, and budgeted end to end.</p>
+      <ul class="proj-points">
+        <li>Wrote the industrial sourcing spec: roof-mounted 2-in-1 sensors, ±2° accuracy, 20-second data cycle, dual power with battery backup, RS485/Ethernet transport.</li>
+        <li>Custom hardware designed in EasyEDA: ATtiny85 + DHT22 sensor nodes speaking RS232 over RJ45 with onboard averaging; ESP32 gateway panels with W5500 Ethernet, 6× RS232 channels, and LCD status displays; roadmap to an ESP32-S3 + 7" touchscreen central panel with a Python server.</li>
+        <li>Ran vendor procurement: budget targets per sensor, formal quotes, and JLCPCB fabrication pricing down to the dollar ($7.30/sensor board).</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">102</div><div class="stat-label">sensors — 6 per warehouse × 17 warehouses</div></div>
+        <div class="stat"><div class="stat-value">PKR 900K</div><div class="stat-label">total delivered-system budget target</div></div>
+        <div class="stat"><div class="stat-value">20s</div><div class="stat-label">data reporting cycle per sensor</div></div>
+      </div>
+      <div class="stack-tags"><span>ESP32</span><span>ATtiny85</span><span>DHT22</span><span>RS232/RS485</span><span>W5500 Ethernet</span><span>EasyEDA</span><span>JLCPCB</span><span>Python</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">3.3</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">VHSMO — Retro Instant-Share Camera <span class="badge venture">Product Design</span></h3>
+          <div class="proj-meta">Own Hardware Venture · <b>2025</b></div>
+        </div>
+        <div class="proj-roles"><span>Product Designer</span><span>Hardware Engineer</span></div>
+      </div>
+      <p class="proj-desc">"We didn't bring back retro. We redefined it." A pocketable 90s-style camera with no rear screen — just an optical viewfinder, three physical controls, and photos on your phone within 5 seconds over Wi-Fi.</p>
+      <ul class="proj-points">
+        <li>Engineered the product architecture: 30mm uniform body, Raspberry Pi + Sony sensor on a single thin PCB, 1,200mAh LiPo for ~3 hours of heavy shooting, 0.91" OLED status strip, two-stage shutter, three-mode dial (Classic/Mono/Clean).</li>
+        <li>Produced photorealistic 3D renders in two colorways and a launch marketing video; prototyping plan covered 3D-printed nylon shell, battery discharge validation, and thermal stress-testing of the image pipeline.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">&lt;5s</div><div class="stat-label">photo-to-phone transfer</div></div>
+        <div class="stat"><div class="stat-value">30mm</div><div class="stat-label">uniform body thickness</div></div>
+        <div class="stat"><div class="stat-value">~3 hrs</div><div class="stat-label">heavy shooting per charge</div></div>
+      </div>
+      <div class="stack-tags"><span>Raspberry Pi</span><span>Sony image sensor</span><span>LiPo</span><span>OLED</span><span>3D printing</span><span>Industrial design</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">3.4</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">SolarEdge DC-Optimized PV — Technical Analysis</h3>
+          <div class="proj-meta">Engineering Documentation (Nestlé engagement) · <b>2025</b></div>
+        </div>
+        <div class="proj-roles"><span>Technical Author</span><span>Systems Analyst</span></div>
+      </div>
+      <p class="proj-desc">A complete engineering overview of SolarEdge's DC-optimized solar architecture — per-panel MPPT optimizers, inverter sizing, commissioning workflow, and NEC/UL safety compliance — written as supporting documentation for industrial plant work.</p>
+      <ul class="proj-points">
+        <li>Covered the full system: module-level power optimizers (~99.5% peak efficiency, up to 25% energy gain vs string inverters), SafeDC shutdown, string design, SetApp commissioning, and monitoring portal setup.</li>
+      </ul>
+      <div class="stack-tags"><span>Solar PV systems</span><span>SolarEdge</span><span>NEC / UL compliance</span><span>Technical writing</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- ═══ 04 VENTURES & CONSULTING ═══ -->
+<section class="chapter alt" id="ventures">
+  <div class="container">
+    <div class="chapter-num">Chapter 04 — Five Projects</div>
+    <h2 class="chapter-title">Ventures &amp; <em>Consulting</em></h2>
+    <p class="chapter-deck">The business side: an AI agency co-founded and built from scratch, deep competitive research, export market entry for a 60-year-old industrial group, and government procurement operations.</p>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">4.1</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">Minibox Digital — AI Outbound Agency <span class="badge venture">Co-Founder</span></h3>
+          <div class="proj-meta">miniboxdigital.com · <b>2026 — ongoing</b> · London-facing, built from Lahore</div>
+        </div>
+        <div class="proj-roles"><span>Co-Founder</span><span>Technical Lead</span></div>
+      </div>
+      <p class="proj-desc">An AI SDR / BDR / lead-generation agency — "pipeline without headcount, built on your stack, owned by you, run by us." I built the technical foundation: the product, the website, and the workflow library it all runs on.</p>
+      <ul class="proj-points">
+        <li>Built and maintain a library of <strong>~40 production n8n workflows</strong> across SEO, lead generation, outreach, RAG/AI agents, content automation, and finance — integrating OpenAI, Claude, Gemini, Pinecone, Apify, DataForSEO, Firecrawl, Gmail/Outlook, WhatsApp, Telegram, and Notion.</li>
+        <li>Built the agency website in Next.js 14 + TypeScript + Tailwind: 7 pages, 26 case studies with flow diagrams and before/after sections, 35 downloadable template files.</li>
+        <li>Authored the 12-chapter strategy &amp; webcopy brief — competitor analysis (AiSDR, 11x, Artisan), productized pricing ($2,500–$10K+/mo tiers), and the positioning this very page borrows its design from.</li>
+        <li>Ran the n8n verified-creator program: 4 templates fully sanitized and submission-ready, including code-node rewrites and a 21MB → 76KB file optimization.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">~40</div><div class="stat-label">production workflows in the library</div></div>
+        <div class="stat"><div class="stat-value">26</div><div class="stat-label">case studies written and shipped on the site</div></div>
+        <div class="stat"><div class="stat-value">15+</div><div class="stat-label">APIs and platforms integrated</div></div>
+      </div>
+      <div class="stack-tags"><span>Next.js 14</span><span>n8n</span><span>OpenAI</span><span>Claude</span><span>Gemini</span><span>Pinecone</span><span>Apify</span><span>DataForSEO</span><span>Firecrawl</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">4.2</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">AI SDR Market — Competitive R&amp;D</h3>
+          <div class="proj-meta">Minibox Digital Internal Research · <b>April 2026</b></div>
+        </div>
+        <div class="proj-roles"><span>Researcher</span><span>Analyst</span></div>
+      </div>
+      <p class="proj-desc">Two publication-grade research reports answering one question: should we build or buy? A full competitive teardown of AiSDR.com, and an engineering blueprint for replicating an AI SDR from scratch.</p>
+      <ul class="proj-points">
+        <li>Teardown covered the 7-step product pipeline, pricing analysis, 100+ synthesized user reviews, an 11-competitor matrix, and market sizing ($4.39B → $17.58B by 2030 at 32.3% CAGR).</li>
+        <li>Blueprint specced the hierarchical multi-agent architecture, per-task LLM selection, deliverability infrastructure (SPF/DKIM/DMARC, 30-day warmup, &lt;0.3% spam threshold), and unit economics: $0.05–0.10 per AI-personalized email vs $5–15 human.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">$17.6B</div><div class="stat-label">market by 2030 — sized and sourced</div></div>
+        <div class="stat"><div class="stat-value">100×</div><div class="stat-label">cost advantage quantified: AI vs human personalization</div></div>
+      </div>
+      <div class="stack-tags"><span>Deep research</span><span>LangGraph / CrewAI</span><span>Unit economics</span><span>Competitive analysis</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">4.3</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">Ghani Himalayan Salt — Export Market Entry</h3>
+          <div class="proj-meta">Ghani Group (est. 1963) — Lahore · <b>2025</b></div>
+        </div>
+        <div class="proj-roles"><span>Export Consultant</span><span>Web Content Producer</span></div>
+      </div>
+      <p class="proj-desc">Market-entry consulting for one of Pakistan's oldest industrial groups entering B2B pink-salt export: platform strategy, compliance requirements, budget scenarios, and the web presence to match.</p>
+      <ul class="proj-points">
+        <li>Authored a 12-page B2B platform research report — Alibaba vs TradeIndia vs Global Sources with a scoring matrix, export licensing/FDA/Halal requirements, a 12-month implementation timeline, and three budget scenarios ($5.5K / $14K / $30K).</li>
+        <li>Produced the "Pink Salt Exports" website content from a 17-page company profile, plus operational Excel templates: export price calculation, commercial invoice, packing list.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">$59.7M</div><div class="stat-label">Pakistani pink-salt export market analyzed</div></div>
+        <div class="stat"><div class="stat-value">91</div><div class="stat-label">importing countries mapped</div></div>
+      </div>
+      <div class="stack-tags"><span>Market research</span><span>Export operations</span><span>B2B platforms</span><span>Web copy</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">4.4</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">Public-Sector Medical Equipment Tenders</h3>
+          <div class="proj-meta">PKLI&amp;RC Lahore — Govt. of Punjab · <b>2025</b></div>
+        </div>
+        <div class="proj-roles"><span>Bid Researcher</span><span>Tender Operator</span></div>
+      </div>
+      <p class="proj-desc">Set up end-to-end capability to bid on Pakistani government procurement — registration, monitoring, and equipment sourcing against live hospital tenders.</p>
+      <ul class="proj-points">
+        <li>Built the process SOP: PPRA registration, e-PADS electronic bidding, and automated tender monitoring; sourced compliant ultrasound machines (GE, Siemens, Philips — $17.5K to $95K per unit) against a PKR 23.24M two-machine tender, plus a 132-piece surgical instruments lot.</li>
+      </ul>
+      <div class="stat-strip">
+        <div class="stat"><div class="stat-value">PKR 23.2M</div><div class="stat-label">tender value researched and sourced against</div></div>
+      </div>
+      <div class="stack-tags"><span>e-PADS</span><span>PPRA</span><span>Medical equipment sourcing</span><span>Bid operations</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">4.5</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">E-Commerce &amp; Physical Products</h3>
+          <div class="proj-meta">Zytek · Click Print Fix · Trucking Dispatch Research · <b>2025</b></div>
+        </div>
+        <div class="proj-roles"><span>Founder / Operator</span><span>Sourcing Specialist</span></div>
+      </div>
+      <p class="proj-desc">Hands-on commerce operations across three tracks — supplier sourcing, physical product manufacturing, and logistics business analysis.</p>
+      <ul class="proj-points">
+        <li><strong>Zytek:</strong> sourced 13 mobile-accessory products from Alibaba/AliExpress (TWS earbuds, MagSafe wallets, 120W chargers), built listing-ready asset packs, MOQ/price tracking, and AI-generated ad creative.</li>
+        <li><strong>Click Print Fix:</strong> own 3D-printing brand — gaming accessories with custom CAD/STL work, tolerance iteration, product photography, and AI marketing imagery.</li>
+        <li><strong>Trucking dispatch:</strong> documented the full US/Canada dispatch business model — broker chains, DAT load boards, BOL/POD flows, and factoring economics — as an operating playbook.</li>
+      </ul>
+      <div class="stack-tags"><span>Alibaba sourcing</span><span>FDM 3D printing</span><span>CAD/STL</span><span>Dropshipping research</span><span>Logistics ops</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- ═══ 05 RESEARCH & EDUCATION ═══ -->
+<section class="chapter" id="research">
+  <div class="container">
+    <div class="chapter-num">Chapter 05 — Foundations</div>
+    <h2 class="chapter-title">Research &amp; <em>Education</em></h2>
+    <p class="chapter-deck">The formal side: a computer science degree in progress, machine-learning coursework with real accuracy numbers, and structured product discovery.</p>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">5.1</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">BS Computer Science — Forman Christian College</h3>
+          <div class="proj-meta">FCCU, Lahore · <b>In progress</b> · AI / ML coursework</div>
+        </div>
+        <div class="proj-roles"><span>Student</span></div>
+      </div>
+      <ul class="proj-points">
+        <li><strong>Capstone — "EarlyAlert":</strong> AI dropout-risk prediction system — decision tree + logistic regression on the UCI student dataset (649 records), SMOTE for 80/20 class imbalance, recall-first evaluation, and a human-in-the-loop ethics design.</li>
+        <li><strong>MNIST classifier:</strong> KNN at <strong>97.48% accuracy</strong> (13,825/14,000 correct on 70,000 images), including a normalization-ablation failure study.</li>
+        <li><strong>Classical AI:</strong> A* campus pathfinding, BFS/DFS, uniform-cost search, and minimax game AI — all implemented in Python.</li>
+      </ul>
+      <div class="stack-tags"><span>Python</span><span>scikit-learn</span><span>Jupyter</span><span>Search algorithms</span><span>SMOTE</span></div>
+    </article>
+
+    <article class="project">
+      <div class="proj-head">
+        <span class="proj-num">5.2</span>
+        <div class="proj-title-wrap">
+          <h3 class="proj-title">Train Effective — Product Discovery</h3>
+          <div class="proj-meta">T-Zone / Stakeholder Essa · <b>2025</b></div>
+        </div>
+        <div class="proj-roles"><span>Product Researcher</span></div>
+      </div>
+      <p class="proj-desc">Structured discovery for a football training app for individual players: competitive teardowns of CoachBetter, Strava, and Headspace, a Duolingo gamification case study, and a consolidated requirements document — availability-based auto-generated weekly training schedules with gamified progress.</p>
+      <div class="stack-tags"><span>Competitive analysis</span><span>UX research</span><span>Requirements synthesis</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section class="contact chapter" id="contact" style="border-bottom:none;">
+  <div class="container">
+    <div class="chapter-num">Chapter 06 — Work With Me</div>
+    <h2>Have a system that <em>should exist</em> but doesn't?</h2>
+    <p class="hero-deck">I take on AI automation, full-stack, and hardware work — as an engineer, architect, or end-to-end consultant. The fastest way to find out if I can help is to ask.</p>
+    <div class="contact-links">
+      <a class="primary" href="mailto:admin@miniboxdigital.com">admin@miniboxdigital.com</a>
+      <a href="https://github.com/dodo-2003" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://miniboxdigital.com" target="_blank" rel="noopener">Minibox Digital ↗</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <span>© 2026 Tajammul Iqbal</span>
+    <span>Lahore, Pakistan — Working Worldwide</span>
+  </div>
+</footer>
+
+<script>
+  // Reveal-on-scroll for project cards
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.project').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
